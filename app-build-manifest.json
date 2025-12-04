@@ -1,0 +1,41 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-5aeada00423166cb.js",
+      "static/chunks/4bd1b696-22b78220ee4efc9a.js",
+      "static/chunks/684-85a80254ff1f5bac.js",
+      "static/chunks/main-app-cc42599c3fbe9daf.js",
+      "static/chunks/app/_not-found/page-e994d042711f3ee4.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-5aeada00423166cb.js",
+      "static/chunks/4bd1b696-22b78220ee4efc9a.js",
+      "static/chunks/684-85a80254ff1f5bac.js",
+      "static/chunks/main-app-cc42599c3fbe9daf.js",
+      "static/css/361973b4dae85fd2.css",
+      "static/chunks/766-29cd10497c2d30c4.js",
+      "static/chunks/892-dedd7844821990b5.js",
+      "static/chunks/app/layout-7b33f23a8e31a34f.js"
+    ],
+    "/contacto/page": [
+      "static/chunks/webpack-5aeada00423166cb.js",
+      "static/chunks/4bd1b696-22b78220ee4efc9a.js",
+      "static/chunks/684-85a80254ff1f5bac.js",
+      "static/chunks/main-app-cc42599c3fbe9daf.js",
+      "static/css/71e978fa2fe8a16c.css",
+      "static/chunks/446-0110eb5d50e0707f.js",
+      "static/chunks/app/contacto/page-fdf20c59004e7492.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-5aeada00423166cb.js",
+      "static/chunks/4bd1b696-22b78220ee4efc9a.js",
+      "static/chunks/684-85a80254ff1f5bac.js",
+      "static/chunks/main-app-cc42599c3fbe9daf.js",
+      "static/css/0eb8cc99a9131cd8.css",
+      "static/chunks/446-0110eb5d50e0707f.js",
+      "static/chunks/766-29cd10497c2d30c4.js",
+      "static/chunks/995-406dfbdc8212d98f.js",
+      "static/chunks/app/page-956121a6ba9563b3.js"
+    ]
+  }
+}
